@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cyberbullying Detection System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Cyberbullying Detection System</h1>
+        <!--<p>AI-powered comment toxicity detection using CALAN-v2</p>-->
+    </header>
+
+    <main>
+
+        <section class="container">
+
+            <h2>Analyze a Comment</h2>
+
+            <p class="description">
+                Enter a social media comment to analyze its toxicity.
+            </p>
+
+            <textarea
+                id="comment"
+                placeholder="Type your comment here..."
+                rows="5"
+            ></textarea>
+
+            <button id="analyzeBtn" onclick="analyzeComment()">
+                Analyze Comment
+            </button>
+
+            <p id="loading"></p>
+
+        </section>
+
+        <section id="results" class="container hidden">
+
+            <h2>Analysis Results</h2>
+
+            <h3 id="status"></h3>
+
+            <h3>Detected Categories</h3>
+
+            <div id="detectedLabels"></div>
+
+            <h3>Category-wise Confidence Scores</h3>
+
+            <div id="predictions"></div>
+
+        </section>
+
+    </main>
+
+   <!-- <footer>
+        <p>Powered by CALAN-v2 | Explainable AI-based Moderation</p>
+    </footer>-->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
